@@ -1,20 +1,20 @@
 {
-  "name": "cricket_client",
-  "package": "cricket-client",
-  "version": "1.0.0",
-  "title": "مكتبة cricket_client — مكتبة cricket_client للغة APL للغة APL",
-  "description": "مكتبة cricket_client للغة APL. كلمات عربية للغة APL تلف حزمة cricket_client.",
-  "entry": "cricket_client_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cricket-client"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cricket_client"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cricket_client"
+ "name": "cricket_client",
+ "package": "cricket-client",
+ "version": "1.0.0",
+ "title": "مكتبة cricket_client للغة APL",
+ "description": "مكتبة cricket_client للغة APL. كلمات عربية للغة APL تلف حزمة cricket_client.",
+ "entry": "cricket_client_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cricket-client"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cricket_client"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cricket_client"
 }
